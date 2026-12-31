@@ -7,7 +7,7 @@ description: SeaweedFS as a small in-cluster S3 staging store (one master, one v
 # dependency below and the CompositionDefinition; hack/validate-version-mirror.py keeps them at one number.
 version: "4.54.0"
 appVersion: "4.54"
-icon: https://raw.githubusercontent.com/krateo-platformops/.github/main/brand/logo.svg
+icon: https://raw.githubusercontent.com/krateo-platformops/.github/f3ec1b9a1b91c76c58a4957a17c19a72c1e852f1/brand/logo.svg
 home: https://github.com/krateo-blueprints/seaweedfs-blueprint
 sources:
   - https://github.com/krateo-blueprints/seaweedfs-blueprint
